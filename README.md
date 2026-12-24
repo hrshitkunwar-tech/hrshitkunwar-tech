@@ -29,4 +29,4 @@ Every repository here runs its tests and a secret scan on each push, and every s
 
 ## Reach me
 
-[mindlyft.io](https://mindlyft.io) · [LinkedIn](https://linkedin.com/in/kunwar-harshit) · [30-minute call](https://calendly.com/hrshit-kunwar/30min)
+[mindlyft.io](https://mindlyft.io) · [LinkedIn](https://linkedin.com/in/kunwar-harshit) · [30-minute call](https://calendly.com/hrshit-kunwar/30min) · [Shop](https://mindlyft.shop)
